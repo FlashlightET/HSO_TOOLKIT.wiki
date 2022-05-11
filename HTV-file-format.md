@@ -1,1 +1,5 @@
-# HTV
+# Format
+HTV is a .webm file renamed to .htv
+
+## Video codec
+The codec is vp9 with a bitrate averaging 1 to 3 or 4 mbps. A CRF of around 12 should be good, but just set it high enough to not introduce blocking in the video (i have yet to figure out the best value because I'm too impatient for the slow vp9 encoder). -speed 4 looks fine on these videos. Some videos in the game like the "I am The Chowder Man" video are actually poorly compressed and hold on i gotta pay attention to a video in class
