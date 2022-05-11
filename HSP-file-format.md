@@ -1,1 +1,1 @@
-Currently being scratched in "format scratching" or something. It is a json array like the hsm files. Has more obvious rhyme/reason but i have yet to a. figure out how it differentiates text vs gif/img/shape/wordart and b. figure out all the variables
+Currently being scratched in "format scratchpad". It is a json array like the hsm files. Has more obvious rhyme/reason but i have yet to a. figure out how it differentiates text vs gif/img/shape/wordart and b. figure out all the variables
