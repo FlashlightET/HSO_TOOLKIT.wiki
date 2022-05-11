@@ -25,6 +25,9 @@ All videos are encoded with fnord WebM for Premiere, built October 17, 2016. It 
 !Thumbnail|downloads/tut-a1.htv|HypnOS Enforcer Tutorial|370x130 yuv420p Profile 0|15fps|688kbps|2019-02-19 18:05:06|
 |Note to self: Finish this
 |![image](https://user-images.githubusercontent.com/29938499/167964975-a89c9dca-bbe0-4735-94e0-91b9a88bd9d0.png)|downloads/tut-hypnos-controlling.htv|HypnOS Controlling Tutorial|200x178 yuv420p Profile 0|Fps is all over the place, but 30fps.|1412kbps|2020-05-09 08:15:27|
+|![image](https://user-images.githubusercontent.com/29938499/167965515-745c787d-1753-4952-9dca-3683fafeec23.png)|downloads/tut-hypnos-desktop.htv|HypnOS Desktop Tutorial|200x178 yuv420p Profile 0|Fps is all over the place, but 30fps.|Lossless|2020-05-09 8:13:22|
+![image](https://user-images.githubusercontent.com/29938499/167965795-7d6781c7-ef54-4ef4-93ea-1690f1c88660.png)|os/screensavers/hs_innerrealm.htv|Inner Realm Screensaver|480x270 yuv420p Profile 0|15fps, but encoded at 29.97fps|1193kbps|2017-08-03 12:45:29|
+|![image](https://user-images.githubusercontent.com/29938499/167965972-4c34b48e-35bb-4fd3-b109-c1f0f2195ac9.png)|video/begintut.hsv|Begin Tutorial|374x190 yuv420p Profile 0|FPS all over the place|Lossless|2018-01-23 21:15:36|
 
 
 
