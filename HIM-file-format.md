@@ -1,0 +1,1 @@
+HIM files are PNG files
