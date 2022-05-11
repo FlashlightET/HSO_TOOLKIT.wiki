@@ -1,0 +1,1 @@
+hex files contain no  hexadecimal data it's "hypnos executable." the contents of an hex file are simply plaintext scripts. i think there's a header sometimes but i forgot
