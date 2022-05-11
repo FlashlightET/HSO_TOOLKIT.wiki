@@ -3,7 +3,7 @@ HTV is a .webm file renamed to .htv
 
 Placeholder example video
 
-![](https://user-images.githubusercontent.com/29938499/167849438-a88fe59b-c7bd-4215-902f-88f0ada5e75a.mp4)
+https://user-images.githubusercontent.com/29938499/167849438-a88fe59b-c7bd-4215-902f-88f0ada5e75a.mp4
 
 
 
