@@ -6,6 +6,8 @@ This page is meant as a reference for encoding custom HTV files for mods.
 
 All videos are encoded with fnord WebM for Premiere, built October 17, 2016. It uses libwebm v0.2.1.0.
 
+# Spoilers ahead, especially at the bottom
+
 | Preview | Filename | Video | Resolution | FPS | Bitrate | Encoder Information |
 |-|-|-|-|-|-|-|
 |![image](https://user-images.githubusercontent.com/29938499/167960901-533cbb07-a03d-4e27-892b-4f0632709d5d.png)|downloads/awesomevid.htv|Chowder Man - I am the Chowder Man (Music Video)|320x180 yuv420p Profile 0|10fps, but encoded at 30fps|760kbps|2020-05-29 09:41:23
@@ -33,7 +35,21 @@ All videos are encoded with fnord WebM for Premiere, built October 17, 2016. It 
 |![image](https://user-images.githubusercontent.com/29938499/167966706-8b84cffe-9522-460a-910c-05117f66079a.png)|video/drugrunners-intro.webm|Drug Runners Intro|192x144 yuv420p Profile 0|10fps at 30|533kbps|2020-05-06 17:22:58
 |other Drug Runners cutscenes here
 |![image](https://user-images.githubusercontent.com/29938499/167966847-3b3fa36a-bf1d-4a15-b5ca-23f48621d88d.png)|video/dutyremoval.webm|Removal from duty|400x225 yuv420p Profile 0|1-3fps (bwl), but encoded at 30fps|Lossless|2018-12-12 12:14:21|
-![image](https://user-images.githubusercontent.com/29938499/167967045-3a2d5395-4855-400c-8455-92b563349906.png)|video/janitorlevelup.webm|Janitor Level Up|300x150 yuv420p Profile 0|0fps, but encoded at 15fps|Lossless| 2018-12-13 13:52:49
+![image](https://user-images.githubusercontent.com/29938499/167967045-3a2d5395-4855-400c-8455-92b563349906.png)|video/janitorlevelup.webm|Janitor Level Up|300x150 yuv420p Profile 0|0fps, but encoded at 15fps|Lossless|2018-12-13 13:52:49
+![image](https://user-images.githubusercontent.com/29938499/167967315-552f676e-ce2c-475e-b7a6-260ee3c63e53.png)|video/janitorlose.webm|Janitor Game Over|300x150 yuv420p Profile 0|15fps|Lossless|2018-12-13 13:50:56
+![image](https://user-images.githubusercontent.com/29938499/167967453-a5de1247-bb94-4355-90ea-045a4d452a63.png)|video/janitorstart.webm|Janitor Start|300x150 yuv420p Profile 0|30fps|Lossless|2018-12-13 13:46:57
+![image](https://user-images.githubusercontent.com/29938499/167967615-4a87ae0c-a53f-450b-a629-5b2265b82f95.png)|video/y2000update.webm|HypnOS Y2K Update Installation|320x180 yuv420p Profile 0|30fps|656kbps|2018-12-11 17:03:31
+![image](https://user-images.githubusercontent.com/29938499/167967775-2872c46b-bb8d-41c2-90a8-1d15f0dadac4.png)|video/y2k-postrsod.webm|HypnOS RSOD glitching & user waking up|480x270 yuv420p Profile 0|10fps, but encoded at 30fps|4581kbps|2019-03-08 20:16:40
+![image](https://user-images.githubusercontent.com/29938499/167967974-0f1d4425-3ab0-4592-9a09-7a024200f56a.png)|video/y2kinterstitial-3d.webm|Mindcrash news report (3 dead) (unused)|480x270 yuv420p Profile 0|10fps, but encoded at 30fps|1454kbps|2019-03-04 16:30:46
+![image](https://user-images.githubusercontent.com/29938499/167968277-c32c5b1b-c7a0-434c-a370-bb6d273de5ac.png)|video/y2kinterstitial-4d.webm|Mindcrash news report (4 dead)|480x270 yuv420p Profile 0|10fps, but encoded at 30fps|1454kbps|2019-03-04 16:23:30
+![image](https://user-images.githubusercontent.com/29938499/167968296-2ca29eae-2895-462e-888b-b03ff127f292.png)|video/y2kinterstitial-5d.webm|Mindcrash news report (5 dead)|480x270 yuv420p Profile 0|10fps, but encoded at 30fps|1453kbps|2019-03-04 16:38:05
+![image](https://user-images.githubusercontent.com/29938499/167968331-67b672f6-4cfe-46a8-9464-84e4691b7e1d.png)|video/y2kinterstitial-6d.webm|Mindcrash news report (6 dead)|480x270 yuv420p Profile 0|10fps, but encoded at 30fps|1453kbps|2019-03-04 16:41:03
+
+
+
+
+
+
 
 
 
