@@ -11,7 +11,8 @@ All videos are encoded with fnord WebM for Premiere, built October 17, 2016. It 
 |![image](https://user-images.githubusercontent.com/29938499/167960901-533cbb07-a03d-4e27-892b-4f0632709d5d.png)|downloads/awesomevid.htv|Chowder Man - I am the Chowder Man (Music Video)|320x180 yuv420p Profile 0|10fps, but encoded at 30fps|760kbps|2020-05-29 09:41:23
 |![image](https://user-images.githubusercontent.com/29938499/167961080-ec099435-7c50-47cb-ad7f-ba61198e7a87.png)|downloads/axxtrial1.htv|Axxelerator Trial Hint #1|200x100 yuv420p Profile 0|10fps, but encoded at 30fps|619kbps|2019-03-03 17:04:28
 |![image](https://user-images.githubusercontent.com/29938499/167961401-746ed9c1-53c1-4c20-8617-b13b955a05ac.png)|downloads/axxtrial2.htv|Axxelerator Trial Hint #2|200x100 yuv420p Profile 0|10fps, but encoded at 30fps|506kbps|2019-03-03 18:09:18
-|![image](https://user-images.githubusercontent.com/29938499/167961520-1ed958ea-07cb-441d-8870-cab6cbebc926.png)|downloads/backtobasics_spot.htv|Back to Basics TV Spot|320x180 yuv420p Profile 0|12.5fps originally, but encoded *and subtitles laid* at 25fps|1792kbps|2019-02-01 14:57:33
+|![image](https://user-images.githubusercontent.com/29938499/167961520-1ed958ea-07cb-441d-8870-cab6cbebc926.png)|downloads/backtobasics_spot.htv<hr>video/backtobasics_spot.webm|Back to Basics TV Spot|320x180 yuv420p Profile 0|12.5fps originally, but encoded *and subtitles laid* at 25fps|1792kbps|2019-02-01 14:57:33
+|![image](https://user-images.githubusercontent.com/29938499/167966621-a661cdee-5fb9-498e-8e05-8a5bb03f284f.png)|video/backtobasics_spotb.webm|Back to Basics TV Spot without subtitles|320x180 yuv420p Profile 0|12.5fps originally, but encoded at 25fps|1840kbps|2019-02-01 13:45:28
 |![image](https://user-images.githubusercontent.com/29938499/167960242-2d44a373-86c0-4b50-9d0c-497d5a3c5d6c.png)|downloads/chowderman-christmaspain.htv|Chowder Man - Christmas Pain in Christmas Town (Music Video)|256x192 yuv420p Profile 0|10fps, but encoded at 30fps|589kbps|2020-05-07 20:54:44
 |![image](https://user-images.githubusercontent.com/29938499/167962013-2548d6bb-4f63-42da-a5d2-08a174513c9c.png)|downloads/easy_spot.htv|Easy TV Spot|320x180 yuv420p Profile 0|12fps, but encoded at 29.97fps|1484kbps|2017-09-03 18:55:29
 |![image](https://user-images.githubusercontent.com/29938499/167962280-df71f514-cfef-4eca-b20b-60496fae7e3d.png)|downloads/fre3zersucks.htv|FRE3ZER caught lip-syncing at Coolfest '99|288x216 yuv420p Profile 0|10fps, but encoded at 30fps|506kbps|2018-09-05 10:49:55|
@@ -28,6 +29,13 @@ All videos are encoded with fnord WebM for Premiere, built October 17, 2016. It 
 |![image](https://user-images.githubusercontent.com/29938499/167965515-745c787d-1753-4952-9dca-3683fafeec23.png)|downloads/tut-hypnos-desktop.htv|HypnOS Desktop Tutorial|200x178 yuv420p Profile 0|Fps is all over the place, but 30fps.|Lossless|2020-05-09 8:13:22|
 ![image](https://user-images.githubusercontent.com/29938499/167965795-7d6781c7-ef54-4ef4-93ea-1690f1c88660.png)|os/screensavers/hs_innerrealm.htv|Inner Realm Screensaver|480x270 yuv420p Profile 0|15fps, but encoded at 29.97fps|1193kbps|2017-08-03 12:45:29|
 |![image](https://user-images.githubusercontent.com/29938499/167965972-4c34b48e-35bb-4fd3-b109-c1f0f2195ac9.png)|video/begintut.hsv|Begin Tutorial|374x190 yuv420p Profile 0|FPS all over the place|Lossless|2018-01-23 21:15:36|
+|![image](https://user-images.githubusercontent.com/29938499/167966240-485cc3e8-4070-4804-9479-a04867e2e234.png)|video/exittut.hsv|Exit Tutorial|374x190 yuv420p Profile 0|FPS all over the place|Lossless|2018-01-23 21:11:08|
+|![image](https://user-images.githubusercontent.com/29938499/167966706-8b84cffe-9522-460a-910c-05117f66079a.png)|video/drugrunners-intro.webm|Drug Runners Intro|192x144 yuv420p Profile 0|10fps at 30|533kbps|2020-05-06 17:22:58
+|other Drug Runners cutscenes here
+|![image](https://user-images.githubusercontent.com/29938499/167966847-3b3fa36a-bf1d-4a15-b5ca-23f48621d88d.png)|video/dutyremoval.webm|Removal from duty|400x225 yuv420p Profile 0|1-3fps (bwl), but encoded at 30fps|Lossless|2018-12-12 12:14:21|
+![image](https://user-images.githubusercontent.com/29938499/167967045-3a2d5395-4855-400c-8455-92b563349906.png)|video/janitorlevelup.webm|Janitor Level Up|300x150 yuv420p Profile 0|0fps, but encoded at 15fps|Lossless| 2018-12-13 13:52:49
+
+
 
 
 
